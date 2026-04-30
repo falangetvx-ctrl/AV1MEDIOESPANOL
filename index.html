@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apostila Falange — Espanhol Ensino Médio Premium Compacta</title>
+<style>
+:root{--paper:#fffdf2;--ink:#1f2937;--brown:#8d6e63;--green:#66bb6a;--sky:#4fc3f7;--blue:#2563eb;--yellow:#facc15;--orange:#f97316;--violet:#7c3aed;--red:#ef4444;--border:#111827;--shadow:0 10px 30px rgba(0,0,0,.18)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:auto;overflow-y:auto}
+body{background:#eef2ff;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.topbar{width:210mm;max-width:calc(100vw - 16px);margin:12px auto;background:#fff;padding:10px 14px;border:2px solid #bfdbfe;border-radius:14px;box-shadow:var(--shadow);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.topbar strong{color:var(--violet);font-size:15px}
+.print-btn{border:none;background:linear-gradient(135deg,var(--violet),var(--blue));color:#fff;font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;cursor:pointer}
+.page{width:210mm;min-height:297mm;margin:0 auto 12px auto;padding:9mm 10mm 14mm 10mm;background:var(--paper);position:relative;overflow:visible;box-shadow:var(--shadow);break-after:page;page-break-after:always;display:flex;flex-direction:column}
+.page:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 16% 6%,rgba(124,58,237,.16),transparent 22%),radial-gradient(circle at 88% 12%,rgba(79,195,247,.14),transparent 24%),radial-gradient(circle at 9% 92%,rgba(250,204,21,.14),transparent 24%);pointer-events:none}
+.content{position:relative;z-index:1;flex:1}
+.header{border:2px solid var(--border);border-radius:14px;background:#fff;padding:7px 10px;text-align:center;margin-bottom:7px;break-inside:avoid;page-break-inside:avoid}
+.kicker{font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--violet)}
+h1{margin:2px 0;color:var(--violet);font-size:22px;line-height:1.05}
+.subtitle{margin:0;font-size:12px;font-weight:800;color:#374151}
+.bars{display:flex;gap:5px;margin:6px auto 0 auto;justify-content:center}
+.bar{width:42px;height:6px;border-radius:999px}.violet{background:var(--violet)}.blue{background:var(--blue)}.sky{background:var(--sky)}.yellow{background:var(--yellow)}.red{background:var(--red)}
+.student-box{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#fff;border:2px dashed var(--blue);border-radius:12px;padding:6px 7px;margin-bottom:6px;break-inside:avoid;page-break-inside:avoid}
+.student-box .full{grid-column:1/-1}
+.line{border-bottom:2px solid #111827;height:21px;font-size:12px;font-weight:800;display:flex;align-items:flex-end}
+.section{background:#fff;border:2px solid #e5e7eb;border-radius:12px;padding:7px 9px;margin:5px 0;page-break-inside:avoid;break-inside:avoid}
+.section-title{display:flex;align-items:center;gap:6px;margin:0 0 4px 0;color:#111827;font-size:15.5px;line-height:1.12}
+.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:var(--violet);color:#fff;font-size:10px;font-weight:900;text-transform:uppercase;white-space:nowrap}
+.badge.green{background:var(--green);color:#0b2a12}.badge.sky{background:var(--sky);color:#0b2a3a}.badge.blue{background:var(--blue)}.badge.orange{background:var(--orange)}.badge.violet{background:var(--violet)}.badge.gold{background:var(--yellow);color:#111}.badge.dark{background:#111827}.badge.red{background:var(--red)}
+p{margin:3px 0;line-height:1.2;font-size:12.4px}
+.explain{background:#eef2ff;border-left:5px solid var(--violet);padding:6px 8px;border-radius:9px;font-size:12.4px;line-height:1.22}
+.highlight{color:var(--violet);font-size:17px;font-weight:1000}
+.word-bank{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0}.word{border:2px solid #c4b5fd;background:#f5f3ff;padding:4px 10px;border-radius:999px;font-weight:900;font-size:12px}
+.big-line{height:28px;border-bottom:2px solid #111827;margin-top:3px}.paragraph-line{height:25px;border-bottom:2px solid #111827;margin-top:3px}
+.options{display:grid;gap:5px;margin-top:5px}.option{border:2px solid #d1d5db;border-radius:10px;padding:6px 8px;font-weight:800;background:#f9fafb;font-size:12.4px}
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:5px}.match-item{border:2px dashed #9ca3af;border-radius:10px;padding:6px 8px;background:#f9fafb;font-weight:900;min-height:32px;font-size:12.4px}
+.sentence-box{background:#eef2ff;border:2px solid #c7d2fe;border-radius:12px;padding:7px 8px;font-weight:900;margin:5px 0;line-height:1.26;font-size:12.4px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:5px}.form-field{border:2px dashed #9ca3af;border-radius:10px;padding:6px 8px;background:#f9fafb;min-height:34px;font-size:12.2px;font-weight:800}
+.num-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:5px}.num-card{border:2px solid #ddd6fe;background:#faf5ff;border-radius:10px;text-align:center;padding:6px;font-weight:900;font-size:12px}
+.abc-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:5px}.abc-card{border:2px solid #bae6fd;background:#f0f9ff;border-radius:8px;text-align:center;padding:5px;font-weight:900;font-size:12px}
+.orientation{font-size:12.2px;line-height:1.28}
+.footer{position:relative;display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:900;color:#374151;z-index:2;margin-top:auto;padding-top:5px}
+.page-number{width:26px;height:26px;border:2px dashed var(--violet);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--violet);background:#fff}
+@media print{body{background:#fff}.topbar{display:none}.page{width:210mm;min-height:297mm;margin:0;padding:9mm 10mm 14mm 10mm;box-shadow:none;page-break-after:always;break-after:page;overflow:visible}.page:last-child{page-break-after:auto;break-after:auto}@page{size:A4;margin:0}}
+@media screen and (max-width:1024px){body{padding:8px}.topbar{width:100%;max-width:100%;margin:8px auto 12px auto}.page{width:100%;max-width:100%;min-height:auto;margin:0 auto 12px auto;padding:14px 14px 20px 14px;overflow:visible;page-break-after:auto;break-after:auto}.student-box,.match-grid,.form-grid{grid-template-columns:1fr}.abc-grid,.num-grid{grid-template-columns:repeat(2,1fr)}.page-number{width:30px;height:30px}}
+</style>
+</head>
+<body>
+<div class="topbar"><strong>🇪🇸 Apostila Falange — Espanhol Ensino Médio - Prueba 1</strong><button class="print-btn" onclick="window.print()">🖨️ Imprimir / Salvar em PDF</button></div>
+
+<section class="page"><div class="content">
+<header class="header"><div class="kicker">Apostila Falange — Espanhol • Ensino Médio Prueba 1</div><h1>Alfabeto, Saudações e Números</h1><p class="subtitle">Comunicação inicial em espanhol • 3º Ensino Médio</p><div class="bars"><span class="bar violet"></span><span class="bar blue"></span><span class="bar sky"></span><span class="bar yellow"></span><span class="bar red"></span></div></header>
+<div class="student-box"><div class="full line">Nome: </div><div class="line">Escola: </div><div class="line">Turma: </div></div>
+<section class="section"><h2 class="section-title">📘 <span class="badge blue">Assunto</span> Por que estudar espanhol no Ensino Médio?</h2><div class="explain"><p>O espanhol é uma língua importante para comunicação, estudo, trabalho e contato com países da América Latina. Nesta apostila, vamos revisar bases essenciais: <b>alfabeto</b>, <b>saudações</b>, <b>identidade</b> e <b>números</b>.</p><p>A proposta é usar o espanhol de forma prática: apresentar-se, entender palavras, soletrar nomes e informar dados pessoais.</p></div></section>
+<section class="section"><h2 class="section-title">🔤 <span class="badge gold">Atividade 1</span> Alfabeto espanhol</h2><p>Leia as letras e circule aquelas que costumam causar dúvida na pronúncia.</p><div class="abc-grid"><div class="abc-card">A</div><div class="abc-card">B</div><div class="abc-card">C</div><div class="abc-card">CH</div><div class="abc-card">D</div><div class="abc-card">E</div><div class="abc-card">F</div><div class="abc-card">G</div><div class="abc-card">H</div><div class="abc-card">J</div><div class="abc-card">LL</div><div class="abc-card">Ñ</div><div class="abc-card">R/RR</div><div class="abc-card">V</div></div><p><b>Escreva três letras diferentes do português ou com som diferente:</b></p><div class="big-line"></div></section>
+<section class="section"><h2 class="section-title">✍️ <span class="badge green">Atividade 2</span> Soletração</h2><p>Escreva seu nome e depois separe as letras como se fosse soletrar em espanhol.</p><p><b>Meu nome:</b></p><div class="big-line"></div><p><b>Soletração:</b></p><div class="big-line"></div></section>
+</div><footer class="footer"><span>Falange Educacional</span><span class="page-number">1</span><span>Uso pedagógico</span></footer></section>
+
+<section class="page"><div class="content">
+<header class="header"><div class="kicker">Saudações e identidade</div><h1>Presentarse en español</h1><p class="subtitle">Cumprimentar • responder • apresentar-se</p><div class="bars"><span class="bar violet"></span><span class="bar blue"></span><span class="bar sky"></span><span class="bar yellow"></span><span class="bar red"></span></div></header>
+<section class="section"><h2 class="section-title">👋 <span class="badge blue">Atividade 3</span> Saudações</h2><p>Ligue a saudação em espanhol ao significado correto.</p><div class="match-grid"><div class="match-item">Hola</div><div class="match-item">Boa noite / boa tarde ao se despedir</div><div class="match-item">Buenos días</div><div class="match-item">Oi / Olá</div><div class="match-item">Buenas noches</div><div class="match-item">Bom dia</div><div class="match-item">Hasta luego</div><div class="match-item">Até logo</div></div></section>
+<section class="section"><h2 class="section-title">🧠 <span class="badge gold">Atividade 4</span> Escolha a resposta adequada</h2><p>Marque a melhor resposta para cada situação.</p><div class="sentence-box">1) Alguém pergunta: ¿Cómo te llamas?</div><div class="option">( &nbsp; ) Me llamo __________. &nbsp;&nbsp; ( &nbsp; ) Tengo quince años. &nbsp;&nbsp; ( &nbsp; ) Vivo en Brasil.</div><div class="sentence-box">2) Alguém pergunta: ¿De dónde eres?</div><div class="option">( &nbsp; ) Soy de Brasil. &nbsp;&nbsp; ( &nbsp; ) Buenos días. &nbsp;&nbsp; ( &nbsp; ) Me gusta música.</div></section>
+<section class="section"><h2 class="section-title">✍️ <span class="badge green">Atividade 5</span> Minha apresentação</h2><p>Complete sua apresentação em espanhol.</p><div class="sentence-box">Hola, me llamo __________________________________________.</div><div class="sentence-box">Soy de ________________________________________________.</div><div class="sentence-box">Estudio en _____________________________________________.</div><div class="sentence-box">Me gusta ______________________________________________.</div></section>
+</div><footer class="footer"><span>Falange Educacional</span><span class="page-number">2</span><span>Uso pedagógico</span></footer></section>
+
+<section class="page"><div class="content">
+<header class="header"><div class="kicker">Números em espanhol</div><h1>Números e dados pessoais</h1><p class="subtitle">Idade • telefone • ordem • informação</p><div class="bars"><span class="bar violet"></span><span class="bar blue"></span><span class="bar sky"></span><span class="bar yellow"></span><span class="bar red"></span></div></header>
+<section class="section"><h2 class="section-title">🔢 <span class="badge gold">Atividade 6</span> Números principais</h2><p>Leia os números e complete os espaços.</p><div class="num-grid"><div class="num-card">1<br>uno</div><div class="num-card">2<br>dos</div><div class="num-card">3<br>tres</div><div class="num-card">4<br>cuatro</div><div class="num-card">5<br>cinco</div><div class="num-card">6<br>seis</div><div class="num-card">7<br>siete</div><div class="num-card">8<br>ocho</div><div class="num-card">9<br>nueve</div><div class="num-card">10<br>diez</div></div><p><b>Escreva em espanhol:</b> 3 = ____________________  7 = ____________________  10 = ____________________</p></section>
+<section class="section"><h2 class="section-title">📱 <span class="badge blue">Atividade 7</span> Dados pessoais</h2><p>Complete usando números em espanhol.</p><div class="sentence-box">Tengo ____________________ años.</div><div class="sentence-box">Mi número de teléfono es: __________________________________________.</div><div class="sentence-box">Mi clase es el ____________________ año del Ensino Médio.</div></section>
+<section class="section"><h2 class="section-title">🏁 <span class="badge green">Atividade 8</span> Ordinais básicos</h2><p>Numere a ordem em espanhol.</p><div class="match-grid"><div class="match-item">1.º</div><div class="match-item">tercero</div><div class="match-item">2.º</div><div class="match-item">primero</div><div class="match-item">3.º</div><div class="match-item">segundo</div></div></section>
+</div><footer class="footer"><span>Falange Educacional</span><span class="page-number">3</span><span>Uso pedagógico</span></footer></section>
+
+<section class="page"><div class="content">
+<header class="header"><div class="kicker">Integração</div><h1>Diálogo simples em espanhol</h1><p class="subtitle">Saudação • identidade • número</p><div class="bars"><span class="bar violet"></span><span class="bar blue"></span><span class="bar sky"></span><span class="bar yellow"></span><span class="bar red"></span></div></header>
+<section class="section"><h2 class="section-title">💬 <span class="badge orange">Atividade 9</span> Complete o diálogo</h2><p>Use as palavras do banco.</p><div class="word-bank"><span class="word">Hola</span><span class="word">me llamo</span><span class="word">soy de</span><span class="word">tengo</span><span class="word">años</span></div><div class="sentence-box">A: ____________________, ¿cómo te llamas?</div><div class="sentence-box">B: Yo ____________________ ____________________.</div><div class="sentence-box">A: ¿De dónde eres?</div><div class="sentence-box">B: ____________________ Brasil.</div><div class="sentence-box">A: ¿Cuántos años tienes?</div><div class="sentence-box">B: ____________________ ________ ____________________.</div></section>
+<section class="section"><h2 class="section-title">🔁 <span class="badge blue">Atividade 10</span> Traduza e adapte</h2><p>Traduza para o espanhol, adaptando para seus dados.</p><div class="sentence-box">Oi, meu nome é __________________________________________.</div><div class="big-line"></div><div class="sentence-box">Eu sou do Brasil e tenho ______ anos.</div><div class="big-line"></div></section>
+</div><footer class="footer"><span>Falange Educacional</span><span class="page-number">4</span><span>Uso pedagógico</span></footer></section>
+
+<section class="page"><div class="content">
+<header class="header"><div class="kicker">Produção final</div><h1>Mi ficha personal</h1><p class="subtitle">Produção escrita para Ensino Médio</p><div class="bars"><span class="bar violet"></span><span class="bar blue"></span><span class="bar sky"></span><span class="bar yellow"></span><span class="bar red"></span></div></header>
+<section class="section"><h2 class="section-title">📝 <span class="badge red">Atividade 11</span> Ficha pessoal em espanhol</h2><p>Preencha sua ficha com informações em espanhol.</p><div class="form-grid"><div class="form-field">Nombre:</div><div class="form-field">Edad:</div><div class="form-field">País:</div><div class="form-field">Escuela:</div><div class="form-field">Clase:</div><div class="form-field">Gusto personal:</div></div></section>
+<section class="section"><h2 class="section-title">🎯 <span class="badge violet">Atividade 12</span> Produção final</h2><p>Escreva um pequeno texto em espanhol com 4 a 6 frases usando: saudação, nome, origem, idade, escola e gosto pessoal.</p><div class="paragraph-line"></div><div class="paragraph-line"></div><div class="paragraph-line"></div><div class="paragraph-line"></div><div class="paragraph-line"></div><div class="paragraph-line"></div></section>
+<section class="section"><h2 class="section-title">✅ <span class="badge green">Revisão final</span></h2><div class="options"><div class="option">( &nbsp; ) Usei uma saudação em espanhol.</div><div class="option">( &nbsp; ) Escrevi meu nome com “me llamo”.</div><div class="option">( &nbsp; ) Usei números em espanhol.</div><div class="option">( &nbsp; ) Revisei acentos e pontuação.</div></div></section>
+<section class="section"><h2 class="section-title">📘 <span class="badge blue">Orientação pedagógica</span></h2><div class="orientation"><p>Esta apostila reúne os assuntos: alfabeto espanhol, saudações, identidade, números, dados pessoais e produção curta.</p><p>As atividades digitais foram adaptadas para impressão compacta, sem áudio, sem certificado e com funcionamento responsivo em qualquer aparelho.</p></div></section>
+</div><footer class="footer"><span>Falange Educacional</span><span class="page-number">5</span><span>Uso pedagógico</span></footer></section>
+
+</body>
+</html>
